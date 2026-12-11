@@ -87,6 +87,10 @@ www.twitch.tv##.preview-card-carousel.iqZbWl.InjectLayout-sc-1i43xsx-0
 www.twitch.tv##.jDHJas.Layout-sc-1xcs6mc-0 > .iXVlMj.Layout-sc-1xcs6mc-0
 www.twitch.tv##.storiesLeftNavSection--TTJzc.dQMmwU.Layout-sc-1xcs6mc-0
 www.twitch.tv##.chat-room__content.jeukXd.Layout-sc-1xcs6mc-0 > div.Layout-sc-1xcs6mc-0 > .fnIdZg.Layout-sc-1xcs6mc-0
+www.twitch.tv##.lcbDeq.Layout-sc-1xcs6mc-0
+www.twitch.tv##.cCmRAx.Layout-sc-1xcs6mc-0
+www.twitch.tv##.gecIKa.Layout-sc-1xcs6mc-0
+
 
 
 ! amazon
@@ -166,6 +170,8 @@ animekai.to##.alert-info.alert
 hianime.to##.block_area-comment.block_area
 myanimelist.net##.ga-impression.bookstore-information
 myanimelist.net##.ga-impression.ga-click.text-ribbon-54.text-ribbon
+reanime.to##.c-tmjfxa.gc-bar
+reanime.cz##.c-tmjfxa.gc-bar
 
 ! proton
 mail.proton.me##.rounded-xl.spotlight--bottom.spotlight
@@ -207,6 +213,8 @@ x.com##.r-494qqr.css-175oi2r
 www.pixiv.net##.hKYKav.sc-4nj1pr-5
 www.facebook.com##[data-visualcompletion="ignore-late-mutation"]
 www.autotrader.com##.w-100.text-center.margin-bottom-5
+www.drawnames.com##.dnbf
+
 
 
 
