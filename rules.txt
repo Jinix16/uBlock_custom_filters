@@ -92,10 +92,8 @@ www.twitch.tv##.cCmRAx.Layout-sc-1xcs6mc-0
 www.twitch.tv##.gecIKa.Layout-sc-1xcs6mc-0
 
 
-
 ! amazon
 www.amazon.com##div.cm_cr_grid_center_right_non_images_widgets > .celwidget > .aui-primitive
-
 
 
 ! 4chan
@@ -172,6 +170,7 @@ myanimelist.net##.ga-impression.bookstore-information
 myanimelist.net##.ga-impression.ga-click.text-ribbon-54.text-ribbon
 reanime.to##.c-tmjfxa.gc-bar
 reanime.cz##.c-tmjfxa.gc-bar
+reanime.cz##.c-87anbi.gc-bar
 
 ! proton
 mail.proton.me##.rounded-xl.spotlight--bottom.spotlight
